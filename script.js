@@ -276,9 +276,9 @@ function buildPartners() {
 
     partners.innerHTML =
         SITE_CONTENT.partners
-            .map(item => `
-            <div
-                class="partner-item reveal">
+           .map((item, index) => `
+           <div
+    class="partner-item reveal ${index === 6 ? 'featured-partner' : ''}">
 
                 <img
                     src="${item.logo}"

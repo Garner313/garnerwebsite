@@ -1266,4 +1266,13 @@ HOMEPAGE RESTORE FIXES
     height:100%;
     object-fit:cover;
 }
+.featured-partner{
+    background:#f59e0b;
+    border-color:#f59e0b;
+}
+
+.featured-partner img{
+    filter:none;
+    opacity:1;
+}
 
